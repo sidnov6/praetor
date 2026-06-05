@@ -1,0 +1,23 @@
+{
+  "name": "praetor-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "PRAETOR deal dashboard — diligence heatmap, red-flag register, entity graph, verdict.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-globe.gl": "^2.27.3",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  }
+}

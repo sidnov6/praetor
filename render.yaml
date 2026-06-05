@@ -1,0 +1,19 @@
+# One-click backend deploy on Render (https://render.com).
+#   New + → "Blueprint" → connect this repo → it reads this file.
+#   Then set GROQ_API_KEY in the dashboard (it is marked sync:false = secret).
+services:
+  - type: web
+    name: praetor-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false                       # set this secret in the Render dashboard
+      - key: PRAETOR_LLM_PROVIDER
+        value: groq
+      - key: SEC_USER_AGENT
+        value: "PRAETOR-diligence/0.1 (sidnov6@gmail.com)"
+      - key: PRAETOR_DATA_DIR
+        value: /data

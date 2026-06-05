@@ -1,0 +1,45 @@
+[
+  {
+    "id": "helios",
+    "code_name": "Project Helios",
+    "target_name": "Helios Renewables GmbH",
+    "jurisdiction": "DE",
+    "sector": "Renewable energy — wind & solar O&M",
+    "description": "Proposed acquisition of a 100% stake in Helios Renewables GmbH, a German operations-and-maintenance provider for wind and solar assets, by a Frankfurt-based infrastructure fund.",
+    "rationale": "Buy-and-build platform in DACH renewables O&M; recurring service revenue, asset-light, exposure to the energy-transition tailwind.",
+    "parties": {
+      "buyer": "Rheinmain Infrastructure Partners",
+      "advisor": "PRAETOR Diligence",
+      "target_counsel": "Kanzlei Adler"
+    },
+    "dataroom_path": "sample_data/dataroom",
+    "known_structure": {
+      "entities": [
+        {"name": "Northwind Holdings Ltd", "type": "LegalEntity", "jurisdiction": "CY"},
+        {"name": "Meridian Capital Ltd", "type": "LegalEntity", "jurisdiction": "VG"},
+        {"name": "Atlas Nominees Ltd", "type": "LegalEntity", "jurisdiction": "VG", "attributes": {"opaque": true}},
+        {"name": "Brenner Family Trust", "type": "LegalEntity", "jurisdiction": "LI"},
+        {"name": "Viktor Sokolov", "type": "Person", "jurisdiction": "RU"},
+        {"name": "Dr. Klaus Brenner", "type": "Person", "jurisdiction": "DE"}
+      ],
+      "ownership": [
+        {"owner": "Northwind Holdings Ltd", "owned": "Helios Renewables GmbH", "pct": 60},
+        {"owner": "Dr. Klaus Brenner", "owned": "Helios Renewables GmbH", "pct": 25},
+        {"owner": "Brenner Family Trust", "owned": "Helios Renewables GmbH", "pct": 15},
+        {"owner": "Meridian Capital Ltd", "owned": "Northwind Holdings Ltd", "pct": 80},
+        {"owner": "Atlas Nominees Ltd", "owned": "Northwind Holdings Ltd", "pct": 20},
+        {"owner": "Viktor Sokolov", "owned": "Meridian Capital Ltd", "pct": 100}
+      ],
+      "directorships": [
+        {"person": "Dr. Klaus Brenner", "company": "Helios Renewables GmbH"},
+        {"person": "Dr. Klaus Brenner", "company": "Brenner O&M Services GmbH"},
+        {"person": "Viktor Sokolov", "company": "Northwind Holdings Ltd"},
+        {"person": "Viktor Sokolov", "company": "Steppe Energy Trading LLC"}
+      ],
+      "counterparties": [
+        {"name": "Steppe Energy Trading LLC", "jurisdiction": "RU", "relationship": "largest customer (22% of revenue)"},
+        {"name": "Brenner O&M Services GmbH", "jurisdiction": "DE", "relationship": "key subcontractor"}
+      ]
+    }
+  }
+]

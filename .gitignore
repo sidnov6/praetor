@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# Praetor runtime data (generated)
+backend/.praetor_data/
+backend/.praetor_test/
+backend/reports/
+*.sqlite
+*.sqlite3
+*.db
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.vercel/
+
+# local tooling
+.claude/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
