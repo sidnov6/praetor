@@ -24,8 +24,9 @@ _RATING_SEV = {
     "STABLE": Severity.LOW,
     "STRONG": Severity.INFO,
 }
-_RATING_RE = re.compile(r"RATING\s*[:\-]?\s*(STRONG|STABLE|WATCH|DISTRESSED)", re.I)
-_SCORE_RE = re.compile(r"SCORE\s*[:\-]?\s*(\d{1,3})", re.I)
+# tolerate markdown/punctuation the model adds, e.g. "RATING: **WATCH**  SCORE: **68**"
+_RATING_RE = re.compile(r"RATING\b[\s:*_\-]*?(STRONG|STABLE|WATCH|DISTRESSED)", re.I)
+_SCORE_RE = re.compile(r"SCORE\b[\s:*_\-]*?(\d{1,3})", re.I)
 
 
 @register
